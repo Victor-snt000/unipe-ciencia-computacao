@@ -1,7 +1,5 @@
 # Material de terceiros (slides, enunciados): fica só no computador.
-# Exceção: o relatório do projeto final, que é trabalho do grupo.
 *.pdf
-!projeto-final-*.pdf
 *.png
 *.jpg
 *.jpeg
