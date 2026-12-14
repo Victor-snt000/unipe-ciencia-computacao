@@ -5,8 +5,8 @@
 
 #include <stdbool.h>
 
-#include "player.h"
 #include "course.h"
+#include "player.h"
 
 #define MIN_PLAYERS 2
 #define MAX_PLAYERS 4

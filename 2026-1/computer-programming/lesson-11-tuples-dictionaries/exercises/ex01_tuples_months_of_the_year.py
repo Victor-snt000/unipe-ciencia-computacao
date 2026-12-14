@@ -32,7 +32,9 @@ print(f"Second semester: {months[6:]}")
 
 # 4
 october = months[9]
-print(f"The letter 'o' appears {october.lower().count('o')} times in '{october.lower()}'")
+print(
+    f"The letter 'o' appears {october.lower().count('o')} times in '{october.lower()}'"
+)
 
 # 5
 person = ("Ana", 21, "João Pessoa")

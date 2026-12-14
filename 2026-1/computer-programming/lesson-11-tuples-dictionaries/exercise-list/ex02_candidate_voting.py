@@ -32,7 +32,9 @@ for candidate, quantity in zip(CANDIDATES, counts, strict=True):
 
 most_votes = max(counts)
 winners = [
-    str(c) for c, quantity in zip(CANDIDATES, counts, strict=True) if quantity == most_votes
+    str(c)
+    for c, quantity in zip(CANDIDATES, counts, strict=True)
+    if quantity == most_votes
 ]
 
 if len(winners) == 1:

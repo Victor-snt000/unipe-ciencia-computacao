@@ -1,3 +1,4 @@
+# ruff: noqa: PLR1730
 # Page 2
 # Exercise 03 — Largest and Smallest in the List
 # Create a list with 6 integers read from the user using while. After filling

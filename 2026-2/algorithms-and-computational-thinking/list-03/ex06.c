@@ -22,8 +22,7 @@ int main(void) {
     for (int i = 0; i < SALARY_COUNT; i++) {
         double salary;
         if (fscanf(file, "%lf", &salary) != 1) {
-            fprintf(stderr, "The file %s must have %d valid numbers.\n", FILE_NAME,
-                    SALARY_COUNT);
+            fprintf(stderr, "The file %s must have %d valid numbers.\n", FILE_NAME, SALARY_COUNT);
             fclose(file);
             return EXIT_FAILURE;
         }

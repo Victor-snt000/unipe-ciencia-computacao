@@ -1,3 +1,4 @@
+# ruff: noqa: PLR1730
 # Page 14 (slides) — Exercise 1
 # Create a tuple with the grades of 5 subjects. Show the highest and the lowest
 # grade without using max() and min(), using for to go through the tuple.

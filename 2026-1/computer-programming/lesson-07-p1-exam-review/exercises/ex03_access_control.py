@@ -35,9 +35,7 @@ while attempts < MAX_ATTEMPTS:
         break
 
     attempts += 1
-    reason = (
-        "Incorrect password." if user == CORRECT_USER else "User not found."
-    )
+    reason = "Incorrect password." if user == CORRECT_USER else "User not found."
     print(f"{reason} Attempts remaining: {MAX_ATTEMPTS - attempts}")
 else:
     print("Access blocked. Try again later.")

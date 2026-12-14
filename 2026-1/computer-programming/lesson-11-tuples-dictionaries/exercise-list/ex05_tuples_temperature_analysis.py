@@ -1,3 +1,4 @@
+# ruff: noqa: PLR1730
 # Exercise list (.txt) — Exercise 5 (Tuples)
 # Temperature Analysis
 # Create a tuple with the temperatures recorded over the 7 days of a week (fixed

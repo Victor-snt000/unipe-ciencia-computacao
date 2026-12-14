@@ -16,7 +16,9 @@ match code:
     case 1:
         print(f"Average: {(a + b) / 2:.2f}")
     case 2:
-        print(f"Difference between the larger and the smaller: {max(a, b) - min(a, b):.2f}")
+        print(
+            f"Difference between the larger and the smaller: {max(a, b) - min(a, b):.2f}"
+        )
     case 3:
         print(f"Product: {a * b:.2f}")
     case 4:

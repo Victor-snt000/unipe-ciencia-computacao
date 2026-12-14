@@ -25,9 +25,7 @@ CENTS = Decimal("0.01")
 products = []
 while len(products) < COUNT:
     name = input(f"Product {len(products) + 1} name: ").strip()
-    price = Decimal(
-        input("Price: R$ ")
-    )  # Decimal avoids rounding errors with money
+    price = Decimal(input("Price: R$ "))  # Decimal avoids rounding errors with money
     products.append({"name": name, "price": price})
 
 most_expensive = cheapest = products[0]

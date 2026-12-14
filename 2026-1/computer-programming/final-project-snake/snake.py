@@ -28,9 +28,7 @@ import random
 # ==========================================
 ROWS = 15
 COLUMNS = 25
-RECORD_FILE = os.path.join(
-    os.path.dirname(os.path.abspath(__file__)), "record.txt"
-)
+RECORD_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "record.txt")
 
 # [row, column] offset of each direction and the opposite direction (no 180° turn)
 OFFSETS = {"w": (-1, 0), "s": (1, 0), "a": (0, -1), "d": (0, 1)}
@@ -122,9 +120,7 @@ def move(snake, direction, ate):
 def check_collision(snake, obstacles):
     """Checks whether the head hit the walls, obstacles or its own body."""
     row, column = head = snake[0]
-    hit_wall = (
-        row <= 0 or row >= ROWS - 1 or column <= 0 or column >= COLUMNS - 1
-    )
+    hit_wall = row <= 0 or row >= ROWS - 1 or column <= 0 or column >= COLUMNS - 1
     return hit_wall or head in obstacles or head in snake[1:]
 
 
