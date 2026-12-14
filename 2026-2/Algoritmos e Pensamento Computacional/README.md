@@ -1,23 +1,23 @@
-# Algoritmos e Pensamento Computacional
+# Algorithms and Computational Thinking
 
-Disciplina do 2º período, em C.
+2nd semester course, in C.
 
-## Assuntos
+## Topics
 
-- condicionais e laços de repetição
-- vetores, matrizes e strings
-- funções e structs
-- leitura e escrita de arquivos
+- conditionals and loops
+- arrays, matrices, and strings
+- functions and structs
+- reading and writing files
 
-## Conteúdo
+## Contents
 
-### [Lista 1](lista-01)
-10 questões: percentuais, somatório de uma série, busca e média em vetores, plano de saúde,
-números primos e contagem e remoção de vogais.
+### [List 1](lista-01)
+10 questions: percentages, sum of a series, search and average in arrays, health plan,
+prime numbers, and counting and removing vowels.
 
-### [Lista 3](lista-03)
-10 questões: tabuada e relatórios em arquivo, ordenação com Bubble Sort, matrizes,
-structs passadas para funções e conversão para maiúsculas pela tabela ASCII.
+### [List 3](lista-03)
+10 questions: multiplication table and file reports, sorting with Bubble Sort, matrices,
+structs passed to functions, and uppercase conversion using the ASCII table.
 
-### [Projeto final: Corrida do Sertão](projeto-final-corrida-do-sertao)
-Jogo de tabuleiro no terminal, feito em grupo.
+### [Final project: Corrida do Sertão](projeto-final-corrida-do-sertao)
+Board game in the terminal, made as a group.

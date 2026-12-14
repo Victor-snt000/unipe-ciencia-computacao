@@ -1,8 +1,8 @@
-# UNIPÊ — Ciência da Computação
+# UNIPÊ — Computer Science
 
-Exercícios e projetos da minha graduação em Ciência da Computação no UNIPÊ.
+Exercises and projects from my Computer Science degree at UNIPÊ.
 
-## Estrutura
+## Structure
 
 ```
 .
@@ -12,7 +12,7 @@ Exercícios e projetos da minha graduação em Ciência da Computação no UNIP�
     └── Algoritmos e Pensamento Computacional/   # C
 ```
 
-## Projetos
+## Projects
 
-- [Snake](2026-1/Programação%20de%20Computadores/projeto-final-snake): jogo da cobrinha no terminal (grupo)
-- [Corrida do Sertão](2026-2/Algoritmos%20e%20Pensamento%20Computacional/projeto-final-corrida-do-sertao): jogo de tabuleiro no terminal (grupo)
+- [Snake](2026-1/Programação%20de%20Computadores/projeto-final-snake): snake game in the terminal (group)
+- [Corrida do Sertão](2026-2/Algoritmos%20e%20Pensamento%20Computacional/projeto-final-corrida-do-sertao): board game in the terminal (group)

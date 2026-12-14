@@ -1,40 +1,40 @@
-# Programação de Computadores
+# Computer Programming
 
-Disciplina do 1º período, em Python.
+1st semester course, in Python.
 
-## Assuntos
+## Topics
 
-- entrada, saída e operações aritméticas
-- condicionais (`if`, `elif`, `else`) e operadores lógicos
-- laços de repetição (`while` e `for`)
-- listas, tuplas e dicionários
+- input, output, and arithmetic operations
+- conditionals (`if`, `elif`, `else`) and logical operators
+- loops (`while` and `for`)
+- lists, tuples, and dictionaries
 
-## Conteúdo
+## Contents
 
-### [Aula 02: Introdução ao Python](aula-02-python-introducao)
-Primeiros programas com entrada e cálculo: idade, aumento de salário e área do trapézio.
+### [Lesson 02: Introduction to Python](aula-02-python-introducao)
+First programs with input and calculation: age, salary raise, and trapezoid area.
 
-### [Aula 03: Estruturas condicionais](aula-03-estruturas-condicionais)
-Decisões a partir de regras e tabelas: média do aluno, senha, reajuste de salário, categorias e preços.
+### [Lesson 03: Conditional structures](aula-03-estruturas-condicionais)
+Decisions based on rules and tables: student average, password, salary adjustment, categories, and prices.
 
-### [Aula 04: Lista de condicionais](aula-04-lista-exercicios-condicionais)
-30 questões curtas sobre comparações, intervalos, múltiplos e classificações.
+### [Lesson 04: Conditionals list](aula-04-lista-exercicios-condicionais)
+30 short questions on comparisons, ranges, multiples, and classifications.
 
-### [Aula 05: Laços de repetição](aula-05-lacos-de-repeticao)
-- **exercicios**: repetição até um valor de parada, contadores, maior valor e pesquisas
-- **miniteste**: 5 questões de condicionais (IMC, empréstimo, garantia, vento e bagagem)
+### [Lesson 05: Loops](aula-05-lacos-de-repeticao)
+- **exercicios**: repeating until a stop value, counters, largest value, and surveys
+- **miniteste**: 5 questions on conditionals (BMI, loan, warranty, wind, and luggage)
 
-### [Aula 06: Lista de `while`](aula-06-lista-while)
-Contagem, tabuada, somas, validação de senha, jogo de adivinhação e caixa eletrônico.
+### [Lesson 06: `while` list](aula-06-lista-while)
+Counting, multiplication table, sums, password validation, guessing game, and ATM.
 
-### [Aula 07: Revisão para a P1](aula-07-revisao-prova-p1)
-Condicionais e laços juntos: calculadora, login com tentativas, caixa registradora e notas.
+### [Lesson 07: Review for the P1 exam](aula-07-revisao-prova-p1)
+Conditionals and loops together: calculator, login with attempts, cash register, and grades.
 
-### [Aula 10: Listas](aula-10-listas)
-Criar, percorrer, filtrar e remover itens, com um cadastro de alunos.
+### [Lesson 10: Lists](aula-10-listas)
+Create, traverse, filter, and remove items, with a student registry.
 
-### [Aula 11: Tuplas e dicionários](aula-11-tuplas-dicionarios)
-Tuplas, dicionários e listas de dicionários: notas, estoque, produtos e agenda de contatos.
+### [Lesson 11: Tuples and dictionaries](aula-11-tuplas-dicionarios)
+Tuples, dictionaries, and lists of dictionaries: grades, inventory, products, and contact book.
 
-### [Projeto final: Snake](projeto-final-snake)
-Jogo da cobrinha no terminal, feito em grupo.
+### [Final project: Snake](projeto-final-snake)
+Snake game in the terminal, made as a group.

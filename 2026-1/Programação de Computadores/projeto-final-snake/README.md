@@ -1,15 +1,15 @@
 # Snake
 
-Jogo da cobrinha no terminal, em Python. Projeto final em grupo de Introdução à
-Programação com Python (UNIPÊ), revisado por mim depois da entrega.
+Snake game in the terminal, in Python. Group final project for Introduction to
+Programming with Python (UNIPÊ), reviewed by me after submission.
 
-## Controles e regras
+## Controls and rules
 
-- `W`, `A`, `S`, `D` + Enter move a cobra
-- `A` é a maçã e `X` é obstáculo
-- bater na borda, num obstáculo ou no próprio corpo encerra o jogo
+- `W`, `A`, `S`, `D` + Enter moves the snake
+- `A` is the apple and `X` is an obstacle
+- hitting the border, an obstacle, or its own body ends the game
 
-## Integrantes
+## Members
 
 - Aldo Baltar Viana Neto
 - Fábio Nicolas Silva
