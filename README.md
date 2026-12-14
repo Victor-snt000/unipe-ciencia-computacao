@@ -7,12 +7,12 @@ Exercises and projects from my Computer Science degree at UNIPÊ.
 ```
 .
 ├── 2026-1/
-│   └── Programação de Computadores/             # Python
+│   └── computer-programming/                    # Python
 └── 2026-2/
-    └── Algoritmos e Pensamento Computacional/   # C
+    └── algorithms-and-computational-thinking/   # C
 ```
 
 ## Projects
 
-- [Snake](2026-1/Programação%20de%20Computadores/projeto-final-snake): snake game in the terminal (group)
-- [Corrida do Sertão](2026-2/Algoritmos%20e%20Pensamento%20Computacional/projeto-final-corrida-do-sertao): board game in the terminal (group)
+- [Snake](2026-1/computer-programming/final-project-snake): snake game in the terminal (group)
+- [Corrida do Sertão](2026-2/algorithms-and-computational-thinking/final-project-corrida-do-sertao): board game in the terminal (group)

@@ -1,9 +1,9 @@
-# Material de terceiros (slides, enunciados): fica só no computador.
+# Third-party material (slides, statements): stays on this computer only.
 *.pdf
 *.png
 *.jpg
 *.jpeg
-aula-*-lista-exercicios.txt
+lesson-*-exercise-list.txt
 
 # Python
 __pycache__/
@@ -17,11 +17,11 @@ venv/
 *.exe
 a.out
 
-# Arquivos gerados ao rodar os programas
-recorde.txt
-vitorias.txt
+# Files generated when running the programs
+record.txt
+wins.txt
 
-# Editores e sistema
+# Editors and system
 .vscode/
 .idea/
 .DS_Store
