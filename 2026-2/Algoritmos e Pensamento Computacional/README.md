@@ -2,25 +2,22 @@
 
 Disciplina do 2º período, em C.
 
-## Estrutura
+## Assuntos
 
-```
-.
-├── lista-01/
-├── lista-03/
-└── projeto-final-corrida-do-sertao/
-```
+- condicionais e laços de repetição
+- vetores, matrizes e strings
+- funções e structs
+- leitura e escrita de arquivos
 
 ## Conteúdo
 
-- **lista-01**: laços, vetores, funções e strings
-- **lista-03**: vetores, matrizes, structs, arquivos e funções
+### [Lista 1](lista-01)
+10 questões: percentuais, somatório de uma série, busca e média em vetores, plano de saúde,
+números primos e contagem e remoção de vogais.
 
-## Como executar
+### [Lista 3](lista-03)
+10 questões: tabuada e relatórios em arquivo, ordenação com Bubble Sort, matrizes,
+structs passadas para funções e conversão para maiúsculas pela tabela ASCII.
 
-```sh
-gcc -Wall -Wextra lista-01/ex01.c -o ex01
-./ex01
-```
-
-A questão 6 da lista 3 lê o `salarios.txt` da pasta atual.
+### [Projeto final: Corrida do Sertão](projeto-final-corrida-do-sertao)
+Jogo de tabuleiro no terminal, feito em grupo.

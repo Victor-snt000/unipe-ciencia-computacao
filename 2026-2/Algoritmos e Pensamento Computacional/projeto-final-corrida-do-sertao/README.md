@@ -5,21 +5,6 @@ de Algoritmos e Pensamento Computacional (UNIPÊ), a partir do
 [repositório original](https://github.com/Julio-Rafael/Corrida-do-Sertao) de Julio Rafael
 e revisado depois da entrega.
 
-## Como jogar
-
-```sh
-make run
-```
-
-Sem `make`:
-
-```sh
-gcc -std=c11 -Wall -Wextra -o corrida src/*.c
-./corrida
-```
-
-Execute a partir desta pasta.
-
 ## Casas
 
 - `*` normal
@@ -28,8 +13,6 @@ Execute a partir desta pasta.
 - `F` fonte: joga de novo
 - `C` cobra: perde uma rodada
 - `G` chegada
-
-O percurso fica em `percurso.txt`: uma linha com 31 casas e o `G` só no final.
 
 ## Integrantes
 

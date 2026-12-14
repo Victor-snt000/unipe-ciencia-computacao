@@ -3,11 +3,7 @@
 Jogo da cobrinha no terminal, em Python. Projeto final em grupo de Introdução à
 Programação com Python (UNIPÊ), revisado por mim depois da entrega.
 
-## Como jogar
-
-```sh
-python3 snake.py
-```
+## Controles e regras
 
 - `W`, `A`, `S`, `D` + Enter move a cobra
 - `A` é a maçã e `X` é obstáculo
